@@ -592,3 +592,11 @@ select,.f input:not([type=checkbox],[type=radio]),.f textarea{width:100%;border:
 .plain li{padding-block:4px}
 .plain h2{font-size:21px;margin-block:20px 4px}
 .plain a{text-decoration:underline;text-underline-offset:4px}
+
+/* ---------- photos are shown whole ----------
+   A photo is the picture the shop posted, uncut, on the home page as on every other page (Jafar, 27 Dec 2026): the rug in the banner,
+   the hung offers, the rugs on the floor plan and the season's piece hold the whole photo inside their shape. Never bring
+   `object-fit: cover` back for a product photo. The two fabric samples of the runner are samples, not photos. */
+.lay-rug img,.hang-cloth img,.rug-cloth img,.season-half img,.season-copy li img,.posts-line img{object-fit:contain}
+.rug.is-round .rug-cloth{border-radius:16px}
+.rug.is-round .rug-cloth img{object-position:50% 50%;transform:none}
