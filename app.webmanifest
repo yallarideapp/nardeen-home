@@ -1,0 +1,36 @@
+{
+  "name": "ناردين هوم",
+  "short_name": "ناردين هوم",
+  "description": "نموذج تصوّري للعرض، وليس الموقع الرسمي للمتجر.",
+  "lang": "ar",
+  "dir": "rtl",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#2b2d39",
+  "theme_color": "#2b2d39",
+  "categories": [
+    "shopping"
+  ],
+  "icons": [
+    {
+      "src": "assets/brand/app-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "assets/brand/app-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "assets/brand/app-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
